@@ -1,0 +1,119 @@
+{
+  "binary": {
+    "accuracy": 0.648,
+    "n": 1000,
+    "per_category": {
+      "adjacency": {
+        "accuracy": 0.5569620253164557,
+        "n": 237
+      },
+      "area": {
+        "accuracy": 0.6230769230769231,
+        "n": 260
+      },
+      "count": {
+        "accuracy": 0.7449392712550608,
+        "n": 247
+      },
+      "presence": {
+        "accuracy": 0.6640625,
+        "n": 256
+      }
+    },
+    "per_country": {
+      "Belgium": {
+        "accuracy": 0.6916167664670658,
+        "n": 334
+      },
+      "Luxembourg": {
+        "accuracy": 0.6385542168674698,
+        "n": 332
+      },
+      "Switzerland": {
+        "accuracy": 0.6137724550898204,
+        "n": 334
+      }
+    }
+  },
+  "grounding": {
+    "acc_iou_50": 0.6571428571428571,
+    "mean_iou": 0.5711166880675074,
+    "n": 245,
+    "per_category": {
+      "point": {
+        "acc_iou_50": 0.6571428571428571,
+        "mean_iou": 0.5711166880675074,
+        "n": 245
+      }
+    },
+    "per_country": {
+      "Belgium": {
+        "acc_iou_50": 0.6493506493506493,
+        "mean_iou": 0.5533503103351184,
+        "n": 77
+      },
+      "Luxembourg": {
+        "acc_iou_50": 0.5853658536585366,
+        "mean_iou": 0.5499905892688487,
+        "n": 82
+      },
+      "Switzerland": {
+        "acc_iou_50": 0.7325581395348837,
+        "mean_iou": 0.6071672832638323,
+        "n": 86
+      }
+    }
+  },
+  "mcq": {
+    "accuracy": 0.35,
+    "n": 500,
+    "per_category": {
+      "adjacency": {
+        "accuracy": 0.38333333333333336,
+        "n": 60
+      },
+      "area": {
+        "accuracy": 0.35384615384615387,
+        "n": 65
+      },
+      "climate zone": {
+        "accuracy": 0.2,
+        "n": 80
+      },
+      "count": {
+        "accuracy": 0.6451612903225806,
+        "n": 62
+      },
+      "country": {
+        "accuracy": 0.08333333333333333,
+        "n": 60
+      },
+      "presence": {
+        "accuracy": 0.38961038961038963,
+        "n": 77
+      },
+      "relative pos": {
+        "accuracy": 0.19047619047619047,
+        "n": 21
+      },
+      "season": {
+        "accuracy": 0.4533333333333333,
+        "n": 75
+      }
+    },
+    "per_country": {
+      "Belgium": {
+        "accuracy": 0.32934131736526945,
+        "n": 167
+      },
+      "Luxembourg": {
+        "accuracy": 0.3313253012048193,
+        "n": 166
+      },
+      "Switzerland": {
+        "accuracy": 0.38922155688622756,
+        "n": 167
+      }
+    }
+  }
+}

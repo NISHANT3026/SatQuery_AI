@@ -1,0 +1,69 @@
+{
+  "accuracy": 0.96,
+  "confusion": {
+    "caption": {
+      "caption": 20,
+      "change": 0,
+      "fusion": 0,
+      "grounding": 0,
+      "vqa": 0
+    },
+    "change": {
+      "caption": 0,
+      "change": 20,
+      "fusion": 0,
+      "grounding": 0,
+      "vqa": 0
+    },
+    "fusion": {
+      "caption": 0,
+      "change": 0,
+      "fusion": 20,
+      "grounding": 0,
+      "vqa": 0
+    },
+    "grounding": {
+      "caption": 0,
+      "change": 0,
+      "fusion": 0,
+      "grounding": 20,
+      "vqa": 0
+    },
+    "vqa": {
+      "caption": 0,
+      "change": 0,
+      "fusion": 4,
+      "grounding": 0,
+      "vqa": 16
+    }
+  },
+  "macro_f1": 0.9595959595959596,
+  "n": 100,
+  "per_label": {
+    "caption": {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "change": {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "fusion": {
+      "f1": 0.9090909090909091,
+      "precision": 0.8333333333333334,
+      "recall": 1.0
+    },
+    "grounding": {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "vqa": {
+      "f1": 0.888888888888889,
+      "precision": 1.0,
+      "recall": 0.8
+    }
+  }
+}

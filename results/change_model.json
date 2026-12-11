@@ -1,0 +1,19 @@
+{
+  "accuracy": 0.7360501567398119,
+  "n": 1595,
+  "per_answer_type": {
+    "class": {
+      "accuracy": 0.39285714285714285,
+      "n": 224
+    },
+    "ratio": {
+      "accuracy": 0.6208530805687204,
+      "n": 211
+    },
+    "yes_no": {
+      "accuracy": 0.8232758620689655,
+      "n": 1160
+    }
+  },
+  "question_only_baseline_accuracy": 0.7278996865203762
+}

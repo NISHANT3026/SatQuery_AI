@@ -1,0 +1,30 @@
+.venv/
+.venv312/
+__pycache__/
+*.pyc
+checkpoints/*
+!checkpoints/router_model.json
+!checkpoints/landcover.npz
+!checkpoints/single_model.npz
+!checkpoints/change_model.npz
+!checkpoints/mobilenetv2-12.onnx
+results/*
+!results/REPORT.md
+!results/router.json
+!results/landcover.json
+!results/change_model.json
+!results/single_model.json
+*.parquet
+
+# Dataset artifacts are large and intentionally local.
+dataset/
+/uploads/
+/previews/
+
+# Local archives, diagnostics and credentials
+*.zip
+*_output.txt
+.env
+.env.*
+*.pem
+*.key

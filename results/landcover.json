@@ -1,0 +1,101 @@
+{
+  "classes": [
+    "Agro-forestry areas",
+    "Arable land",
+    "Beaches, dunes, sands",
+    "Broad-leaved forest",
+    "Coastal wetlands",
+    "Complex cultivation patterns",
+    "Coniferous forest",
+    "Industrial or commercial units",
+    "Inland waters",
+    "Inland wetlands",
+    "Land principally occupied by agriculture, with significant areas of natural vegetation",
+    "Marine waters",
+    "Mixed forest",
+    "Moors, heathland and sclerophyllous vegetation",
+    "Natural grassland and sparsely vegetated areas",
+    "Pastures",
+    "Permanent crops",
+    "Transitional woodland, shrub",
+    "Urban fabric"
+  ],
+  "fusion": {
+    "mAP": 0.47218393417536636,
+    "macro_f1": 0.33209359645843506,
+    "micro_f1": 0.6083140877598152,
+    "n": 500,
+    "per_country": {
+      "Belgium": {
+        "mAP": 0.5859668556241161,
+        "macro_f1": 0.3526662290096283,
+        "micro_f1": 0.6443148688046647,
+        "n": 167
+      },
+      "Luxembourg": {
+        "mAP": 0.5277383975481097,
+        "macro_f1": 0.3061889111995697,
+        "micro_f1": 0.6169354838709677,
+        "n": 166
+      },
+      "Switzerland": {
+        "mAP": 0.4522051216567341,
+        "macro_f1": 0.31890761852264404,
+        "micro_f1": 0.5659863945578232,
+        "n": 167
+      }
+    }
+  },
+  "s1": {
+    "mAP": 0.39023294976415,
+    "macro_f1": 0.3135470449924469,
+    "micro_f1": 0.5856757797458606,
+    "n": 500,
+    "per_country": {
+      "Belgium": {
+        "mAP": 0.4955600140979677,
+        "macro_f1": 0.33557677268981934,
+        "micro_f1": 0.6150091519219036,
+        "n": 167
+      },
+      "Luxembourg": {
+        "mAP": 0.48175396658064507,
+        "macro_f1": 0.3157808780670166,
+        "micro_f1": 0.6251428571428571,
+        "n": 166
+      },
+      "Switzerland": {
+        "mAP": 0.3729729983766503,
+        "macro_f1": 0.2899720370769501,
+        "micro_f1": 0.5207756232686981,
+        "n": 167
+      }
+    }
+  },
+  "s2": {
+    "mAP": 0.4453269814922358,
+    "macro_f1": 0.31204813718795776,
+    "micro_f1": 0.6046835149547879,
+    "n": 500,
+    "per_country": {
+      "Belgium": {
+        "mAP": 0.5607011553012647,
+        "macro_f1": 0.3406001031398773,
+        "micro_f1": 0.6439674315321984,
+        "n": 167
+      },
+      "Luxembourg": {
+        "mAP": 0.5075773967586309,
+        "macro_f1": 0.29503193497657776,
+        "micro_f1": 0.6091572660915726,
+        "n": 166
+      },
+      "Switzerland": {
+        "mAP": 0.4271787488301149,
+        "macro_f1": 0.2919299900531769,
+        "micro_f1": 0.563573883161512,
+        "n": 167
+      }
+    }
+  }
+}
